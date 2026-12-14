@@ -207,7 +207,7 @@ RSpec.describe 'Percentage object initialized with an integer value' do
 
     context 'with an integer argument' do
       it 'returns itself' do
-        object = percentage.truncate
+        object = percentage.truncate(2)
 
         expect(object.object_id).to eq(percentage.object_id)
       end

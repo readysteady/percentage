@@ -1,9 +1,5 @@
 # percentage
 
-![Gem Version](https://badge.fury.io/rb/percentage.svg)
-![Test Status](https://github.com/readysteady/percentage/actions/workflows/test.yml/badge.svg)
-
-
 Ruby gem for working with percentages.
 
 
@@ -16,6 +12,10 @@ Using Bundler:
 Using RubyGems:
 
     $ gem install percentage
+
+Using Spinel:
+
+    $ spin add percentage --git https://github.com/readysteady/percentage
 
 
 ## Constructing Percentages

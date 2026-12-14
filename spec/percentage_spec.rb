@@ -1,6 +1,5 @@
 require_relative '../lib/percentage'
 require_relative '../lib/percentage/yaml'
-require 'bigdecimal/util'
 
 RSpec.describe Percentage do
   it 'is comparable' do

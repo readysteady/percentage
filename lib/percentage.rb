@@ -29,11 +29,11 @@ class Percentage
 
   def to_d
     if @value.integer?
-      @value.to_d / 100
+      BigDecimal(@value) / 100
     elsif BigDecimal === @value
       @value
     else
-      @value.to_d(0)
+      BigDecimal(@value, _ndigits=0)
     end
   end
 
